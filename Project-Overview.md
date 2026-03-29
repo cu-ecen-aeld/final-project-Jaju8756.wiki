@@ -1,0 +1,58 @@
+## Overview
+This project implements an **embedded Linux-based interactive Tic-Tac-Toe system** using a **BeagleBone Black** platform. The system integrates **hardware input (joystick over I2C)** and **output display (OLED over I2C)** with a **custom Linux kernel character driver (aesdchar)** to demonstrate full-stack embedded Linux design.
+
+### Goal and motivation
+The primary goal and motivation of this project are to explore and demonstrate:
+- Interaction between user-space applications and kernel-space drivers
+- Use of Linux system calls (read, write, ioctl, llseek)
+- Integration of hardware peripherals via I2C
+- Implementation of a real-time interactive application in C++
+
+## Target Build System
+This project uses **Buildroot** as the embedded Linux build system.
+
+## Hardware Platform
+The project is implemented on the **BeagleBone Black** platform.
+
+### Hardware Components:
+- BeagleBone Black (ARM Cortex-A8)
+- I2C OLED Display (SSD1306-based, 128x64) (may be modified in the future)
+- I2C Joystick module (or equivalent input device)
+
+## Open-Source Projects Used
+Reference: [Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z)
+
+## Previously Discussed Content
+This project builds upon the following course content:
+
+- **aesdchar driver**
+  - Character device driver with circular buffer
+  - File operations: read, write, llseek
+- **aesdsocket server**
+  - Socket-based communication (conceptual reuse)
+- **Threading and synchronization**
+  - Mutex usage in user-space and kernel-space
+- **System calls**
+  - open, read, write, ioctl
+- **Buildroot integration**
+  - Adding custom applications and kernel modules
+
+## New Content
+- I2C communication using `/dev/i2c-*`
+- Real-time hardware interaction
+- Input device handling (joystick navigation)
+- Framebuffer-style display control (OLED)
+- Event-driven input handling
+- Mapping hardware input to system-level commands
+
+## Shared Material
+This project is developed individually and does not reuse content from other coursework.
+
+## Source Code Organization
+- Buildroot repository will be hosted at: [Buidroot](https://github.com/cu-ecen-aeld/final-project-Jaju8756)
+- Application (Tic-Tac-Toe + I2C handling) will be hosted at: [Application](https://github.com/Jaju8756/AESD_S26_TicTacToe.git)
+
+## Project members
+Jacqulin Justin
+
+## Schedule Page
