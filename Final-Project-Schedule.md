@@ -10,7 +10,13 @@
 
 | Target Milestone | Status | Owner | Issue Link |
 |------------------|--------|-------|------------|
-| Sprint 1         | ➕     | Jacqulin Justin   | https://github.com/Jaju8756/AESD_S26_TicTacToe.git |
-| Sprint 1         | ❌     | Jacqulin Justin   |
-
-
+| Sprint 1         | ➕     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/1 |
+| Sprint 1         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/2 |
+| Sprint 1         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/3 |
+| Sprint 1         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/4 |
+| Sprint 2         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/5 |
+| Sprint 2         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/6 |
+| Sprint 2         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/7 |
+| Sprint 3         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/8 |
+| Sprint 3         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/9 |
+| Sprint 3         | ❌     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/10 |
