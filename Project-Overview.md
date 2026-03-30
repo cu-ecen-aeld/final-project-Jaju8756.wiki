@@ -53,7 +53,7 @@ This project is developed individually and does not reuse content from other cou
 
 ## Source Code Organization
 - Buildroot repository will be hosted at: [Buildroot](https://github.com/cu-ecen-aeld/final-project-Jaju8756)
-- Application (Tic-Tac-Toe + I2C handling) will be hosted at: [Application](https://github.com/Jaju8756/AESD_S26_TicTacToe.git)
+- Application (Tic-Tac-Toe + I2C handling) will be hosted at: [Application](https://github.com/Jaju8756/TicTacToe_s26_AESD.git)
 
 ## Project members
 Jacqulin Justin
