@@ -59,4 +59,4 @@ This project is developed individually and does not reuse content from other cou
 Jacqulin Justin
 
 ## Schedule Page
-[Project schedule](https://github.com/users/Jaju8756/projects/2/views/1)
+[Project schedule](https://github.com/users/Jaju8756/projects/7/views/1?groupedBy%5BcolumnId%5D=270496046)
