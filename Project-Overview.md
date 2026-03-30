@@ -23,7 +23,8 @@ The project is implemented on the **BeagleBone Black** platform.
 - GPIO Joystick module (or equivalent input device)
 
 ## Open-Source Projects Used
-Reference: [Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z)
+[Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z) as reference \
+[I2CDriver for BBB](https://github.com/deeplyembeddedWP/SSD1306-OLED-display-driver-for-BeagleBone)
 
 ## Previously Discussed Content
 This project builds upon the following course content:
