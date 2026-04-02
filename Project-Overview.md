@@ -9,7 +9,8 @@ The primary goal and motivation of this project are to explore and demonstrate:
 - Implementation of a real-time interactive application in C++
 
 ### Block diagram
-<img width="991" height="521" alt="Block_diagramTictactoe" src="https://github.com/user-attachments/assets/7ea6d41e-7222-4853-8ae1-d909217e79a6" />
+<img width="991" height="521" alt="Block_diagramTictactoe" src="https://github.com/user-attachments/assets/08085020-ca78-44c2-9700-57a9a6c69ecc" />
+
 
 ## Target Build System
 This project uses **Buildroot** as the embedded Linux build system.
