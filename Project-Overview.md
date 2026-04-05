@@ -26,7 +26,8 @@ The project is implemented on the Raspberry Pi 4 Model B platform.
 
 ## Open-Source Projects Used
 [Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z) as reference \
-[I2CDriver for BBB](https://github.com/deeplyembeddedWP/SSD1306-OLED-display-driver-for-BeagleBone)
+[I2C and SPI setup](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
+[Wlan configuration](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
 
 ## Previously Discussed Content
 This project builds upon the following course content:
