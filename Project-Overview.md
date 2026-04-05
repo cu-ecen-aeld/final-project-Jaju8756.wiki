@@ -1,11 +1,11 @@
 ## Overview
-This project implements an **embedded Linux-based interactive Tic-Tac-Toe system** using a **BeagleBone Black** platform. The system integrates **hardware input (joystick over ADC)** and **output display (OLED over I2C)** with a **custom Linux kernel character driver (aesdchar)** to demonstrate full-stack embedded Linux design.
+This project implements an embedded Linux-based interactive Tic-Tac-Toe system using a Raspberry Pi 4 Model B platform. The system integrates hardware input (joystick over external ADC MCP3002 via SPI) and output display (OLED over I2C) with a custom Linux kernel character driver (aesdchar) to demonstrate full-stack embedded Linux design.
 
 ### Goal and motivation
 The primary goal and motivation of this project are to explore and demonstrate:
 - Interaction between user-space applications and kernel-space drivers
 - Use of Linux system calls (read, write, ioctl, llseek)
-- Integration of hardware peripherals via I2C and ADC
+- Integration of hardware peripherals via I2C and SPI (MCP3002 ADC)  
 - Implementation of a real-time interactive application in C++
 
 ### Block diagram
@@ -16,12 +16,13 @@ The primary goal and motivation of this project are to explore and demonstrate:
 This project uses **Buildroot** as the embedded Linux build system.
 
 ## Hardware Platform
-The project is implemented on the **BeagleBone Black** platform.
+The project is implemented on the Raspberry Pi 4 Model B platform.
 
 ### Hardware Components:
-- BeagleBone Black (ARM Cortex-A8)
-- I2C OLED Display (SSD1306-based, 128x64) (may be modified in the future)
-- GPIO Joystick module (or equivalent input device)
+- Raspberry Pi 4 Model B (ARM Cortex-A72)  
+- I2C OLED Display (SSD1306-based, 128x64) 
+- MCP3002 ADC (SPI-based) for joystick analog input  
+- GPIO/ADC Joystick module (or equivalent input device)
 
 ## Open-Source Projects Used
 [Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z) as reference \
@@ -42,7 +43,8 @@ This project builds upon the following course content:
 
 ## New Content
 - I2C communication using `/dev/i2c-*`
-- ADC module 
+- SPI communication using `/dev/spidev*` (MCP3002 ADC interface)
+- External ADC integration (MCP3002 via SPI, since Raspberry Pi lacks built-in ADC)  
 - Real-time hardware interaction
 - Input device handling (joystick navigation)
 - Framebuffer-style display control (OLED)
