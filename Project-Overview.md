@@ -1,5 +1,5 @@
 ## Overview
-This project implements an embedded Linux-based interactive Tic-Tac-Toe system using a Raspberry Pi 4 Model B platform. The system integrates hardware input (joystick over external ADC MCP3002 via SPI) and output display (OLED over I2C) with a custom Linux kernel character driver (aesdchar) to demonstrate full-stack embedded Linux design.
+This project implements an embedded Linux-based **interactive Tic-Tac-Toe** system using a **Raspberry Pi 4 Model B** platform. The system integrates hardware input (joystick over external ADC MCP3002 via SPI) and output display (OLED over I2C) with a custom Linux kernel character driver (aesdchar) to demonstrate full-stack embedded Linux design.
 
 ### Goal and motivation
 The primary goal and motivation of this project are to explore and demonstrate:
@@ -9,8 +9,7 @@ The primary goal and motivation of this project are to explore and demonstrate:
 - Implementation of a real-time interactive application in C++
 
 ### Block diagram
-<img width="991" height="521" alt="Block_diagramTictactoe" src="https://github.com/user-attachments/assets/08085020-ca78-44c2-9700-57a9a6c69ecc" />
-
+![block_diagram_TTT](https://github.com/cu-ecen-aeld/final-project-Jaju8756/blob/main/images/Block_diagram_TTT.png)
 
 ## Target Build System
 This project uses **Buildroot** as the embedded Linux build system.
@@ -26,7 +25,7 @@ The project is implemented on the Raspberry Pi 4 Model B platform.
 
 ## Open-Source Projects Used
 [Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z) as reference \
-[I2C and SPI setup](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
+[I2C and SPI setup](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c) \
 [Wlan configuration](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
 
 ## Previously Discussed Content
