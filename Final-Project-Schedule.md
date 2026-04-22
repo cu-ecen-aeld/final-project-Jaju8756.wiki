@@ -19,4 +19,4 @@
 | Sprint 3         | ✔️     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/5 |
 | Sprint 3         | ✔️     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/11 |
 | Sprint 3         | ✔️     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/9 |
-| Sprint 3         | ➕     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/10 |
+| Sprint 3         | ✔️     | Jacqulin Justin   | https://github.com/cu-ecen-aeld/final-project-Jaju8756/issues/10 |
