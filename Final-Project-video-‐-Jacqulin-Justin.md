@@ -3,16 +3,20 @@ This page provides an overview of Jacqulin Justin's contribution to the AESD Fin
 # Video Outline
 See <TODO: insert link to video>
 
-The video demonstrates:
+The presentation demonstrates:
+* Hardware Setup
+* Software Architecture
+* Game Features
+* Synchronization Approach
+* Improvements (Future Work)
 
-    Setup of widget X
-    Connect to widget X using widget Y
-    Show feature Z of Widget X
 
 ## Challenges
 My most difficult challenge when implementing this project were:
+* Hardware platform selection and transition: The project was initially planned on BeagleBone Black for its built-in ADC, but due to configuration and integration challenges, I migrated to Raspberry Pi 4. This required redesigning the input system using an external MCP3002 ADC and adapting the entire software stack accordingly. 
 
 * Buildroot configuration and system integration: Adding post-image scripts, and ensuring configurations propagated correctly into the final image was challenging. Debugging why `config.txt` changes were not reflected required understanding the full build pipeline.
+
 
 ## Lessons Learned
 
