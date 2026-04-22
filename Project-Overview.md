@@ -21,7 +21,7 @@ The project is implemented on the Raspberry Pi 4 Model B platform.
 - Raspberry Pi 4 Model B (ARM Cortex-A72)  
 - I2C OLED Display (SSD1306-based, 128x64) 
 - MCP3002 ADC (SPI-based) for joystick analog input  
-- GPIO/ADC Joystick module (or equivalent input device)
+- GPIO/ADC Joystick module Ky-023
 
 ## Open-Source Projects Used
 [Tictactoe game using Qt](https://youtu.be/_viMccjmBBk?si=Mgl5lYTzwdCMnW1Z) as reference \
