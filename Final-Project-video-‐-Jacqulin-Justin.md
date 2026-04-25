@@ -1,9 +1,9 @@
 # Overview
 This page provides an overview of Jacqulin Justin's contribution to the AESD Final Project .
 # Video Outline
-See [TicTacToe Demo- AESD]([https://drive.google.com/file/d/14zdti8m_DQDCHHiKr9nCnVf8g3LC1sWY/view?usp=drivesdk](https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F14zdti8m_DQDCHHiKr9nCnVf8g3LC1sWY%2Fview%3Fusp%3Ddrivesdk&data=05%7C02%7CJaju.Justin%40colorado.edu%7C3f27e4ff4a6b4230186b08dea321a477%7C3ded8b1b070d462982e4c0b019f46057%7C1%7C0%7C639127562037440460%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=XxppVCJO3xRDtnChXJjd10H9J8AcmEOkLi6QzWbhB40%3D&reserved=0))
+Watch video : [TicTacToe demo](https://drive.google.com/file/d/14zdti8m_DQDCHHiKr9nCnVf8g3LC1sWY/view?usp=sharing)
 
-The presentation demonstrates:
+The video demonstrates:
 * Hardware Setup
 * Software Architecture
 * Game Features
